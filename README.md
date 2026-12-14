@@ -7,8 +7,10 @@ Tempat mengunduh Vowelo versi komputer. Repo ini hanya berisi berkas rilis; kode
 ### Memasang pertama kali
 
 1. Unduh installer terbaru: **[Vowelo.msi](https://github.com/aditrioka/vowelo-rilis/releases/latest/download/Vowelo.msi)**
-2. Klik dua kali berkas yang terunduh. Kalau Windows menampilkan "Windows protected your PC", klik "More info", lalu "Run anyway".
-3. Ikuti langkahnya sampai selesai, lalu buka Vowelo dari pintasan di desktop atau dari menu Start.
+2. Microsoft Edge biasanya menahan unduhannya dengan pesan "Vowelo.msi isn't commonly downloaded". Di daftar unduhan, arahkan kursor ke baris itu, klik tombol "…", lalu pilih "Keep". Di jendela "Make sure you trust Vowelo.msi before you open it", klik panah di samping tombol "Delete", lalu pilih "Keep anyway".
+3. Buka berkas yang terunduh ("Open file" di daftar unduhan, atau klik dua kali di folder Downloads). Kalau Windows menampilkan "Windows protected your PC", klik "More info", lalu "Run anyway".
+4. Ikuti langkahnya: Next, Next, Install, lalu Finish. Tidak perlu kata sandi administrator.
+5. Buka Vowelo dari pintasan di desktop atau dari menu Start, lalu masuk dengan Google.
 
 ### Memperbarui
 
