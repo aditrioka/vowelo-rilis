@@ -22,7 +22,7 @@ Hanya untuk Mac dengan chip Apple (M1 atau yang lebih baru). Mac dengan prosesor
 
 ### Memasang pertama kali
 
-1. Unduh: **[Vowelo.dmg](https://github.com/aditrioka/vowelo-rilis/releases/download/v0.13.0/Vowelo.dmg)** (versi 0.13.0)
+1. Unduh: **[Vowelo.dmg](https://github.com/aditrioka/vowelo-rilis/releases/download/v0.14.0/Vowelo.dmg)** (versi 0.14.0)
 2. Klik dua kali berkas yang terunduh, lalu seret ikon Vowelo ke folder Applications.
 3. Buka Vowelo dari folder Applications. Karena aplikasinya belum bertanda tangan Apple, Mac akan menolak membukanya pada kali pertama. Tutup pesannya, buka System Settings > Privacy & Security, gulir ke bawah, klik "Open Anyway" di samping pesan tentang Vowelo, lalu konfirmasi dengan kata sandi Mac atau Touch ID.
 4. Sesudah itu Vowelo terbuka seperti aplikasi lain.
